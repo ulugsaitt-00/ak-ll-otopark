@@ -99,10 +99,14 @@ def main():
                       ":print_format=json[a]", "-map", "[a]", "-t", f"{toplam:.3f}",
                       "-f", "null", "-"], sessiz=False)
     m = json.loads(re.findall(r"\{[^{}]*\"input_i\"[^{}]*\}", olcum.stderr)[-1])
-    ln = (f"loudnorm=I={HEDEF_LUFS}:TP={HEDEF_TP}:LRA={HEDEF_LRA}"
-          f":measured_I={m['input_i']}:measured_TP={m['input_tp']}"
-          f":measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}"
-          f":offset={m['target_offset']}:linear=true")
+    if float(m["input_i"]) < -70:  # -inf: tamamen sessiz taslak (ses ve müzik yok)
+        print("   uyarı: ses sessiz, normalize atlandı (taslak kurgu)")
+        ln = "anull"
+    else:
+        ln = (f"loudnorm=I={HEDEF_LUFS}:TP={HEDEF_TP}:LRA={HEDEF_LRA}"
+              f":measured_I={m['input_i']}:measured_TP={m['input_tp']}"
+              f":measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}"
+              f":offset={m['target_offset']}:linear=true")
 
     ad = "getir.mp4" if a.bolum is None else f"getir_bolum_{a.bolum.replace(',', '-')}.mp4"
     cikti = OUT / ad
