@@ -1,0 +1,20 @@
+# getir-belgesel: proje kuralları
+
+YouTube belgesel videosu. Türkçe, yüzsüz, yapay zeka destekli, 1920x1080, 30 fps, yaklaşık 11 dakika.
+Kaynak paket: Claude Doc "Getir belgeseli: senaryo ve üretim paketi" (12 Aralık 2026).
+
+## Dosyalar
+- `script/senaryo.md`: seslendirme metni. Bölümler `### Bölüm N` başlıklı; `[köşeli parantez]` kurgu notudur, okunmaz.
+- `script/bolumler/bolum_N.txt`: `scripts/bolumle.py` ile senaryodan üretilir. Elle düzeltme senaryoda yapılır.
+- `script/sahneler.json`: 32 sahne (no, bölüm, tür, dosya, hareket, prompt). Kurgu sırası budur.
+- `script/promptlar/sahne_XX.txt`: yapay zeka görsel promptları (stil eki dahil).
+- `script/arastirma.md`: kaynaklı zaman çizelgesi. Senaryodaki her rakam buradan gelmeli.
+
+## Kurallar
+- Rakam değiştirmeden önce `script/arastirma.md` ile karşılaştır; doğrulanamayan bilgi senaryoya girmez.
+- Gerçek kişilerin yüzü üretilmez (isim kartı ve siluet). Getir, Uber, Mubadala logoları çizdirilmez.
+- Dava kısmı "iddia ediyor" diliyle anlatılır, hüküm kurulmaz.
+- Grafikler yapay zekayla değil `scripts/charts.py` ile kendi veriden çizilir. Renk: lacivert #1B2A41, amber #F2A541.
+- API anahtarı yalnız `.env`'de durur; dosyaya yazılmaz, ekrana basılmaz.
+- Ücretli hesap açma, kayıt ve ödeme kullanıcının kararıdır; gereken yerde durulur ve sorulur.
+- Ses: her bölüm ayrı dosya, son karışım -14 LUFS, müzik anlatımın altında (~%12).

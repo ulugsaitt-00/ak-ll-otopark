@@ -1,0 +1,60 @@
+# getir-belgesel
+
+Kanalın ilk videosu: Getir'in yükselişi ve küçülmesi. Türkçe, yüzsüz, 1920x1080, 30 fps.
+Kaynak paket: Claude Doc "Getir belgeseli: senaryo ve üretim paketi" (12 Aralık 2026).
+Proje kuralları: [CLAUDE.md](CLAUDE.md).
+
+## Klasörler
+
+```
+script/
+  senaryo.md            seslendirme metni (### Bölüm 0-8)
+  bolumler/bolum_N.txt  okunacak metin, kurgu notları çıkarılmış (bolumle.py üretir)
+  sahneler.json         32 sahne: bölüm, tür (ai/grafik/kart), dosya, hareket, prompt
+  sahne_listesi.md      sahne tablosu, okunabilir hali
+  promptlar/            16 yapay zeka görsel promptu, stil eki dahil
+  arastirma.md          kaynaklı zaman çizelgesi ve doğrulanamayanlar
+  yayin/                başlıklar, açıklama, etiketler, küçük resim
+audio/vo/               bolum_0.mp3 ... bolum_8.mp3 (tts.py)
+audio/music/            telifsiz müzik (YouTube Ses Kitaplığı)
+visuals/ai/             üretilen illüstrasyonlar: sahne_03.png ...
+visuals/charts/         grafik ve kartlar (charts.py)
+visuals/clips/          isteğe bağlı görselden video klipleri: sahne_03.mp4 ...
+scripts/                betikler (aşağıda)
+build/, out/            ara dosyalar ve sonuç (git'e girmez)
+```
+
+## Kurulum
+
+ffmpeg ve Python 3.10+ gerekir.
+
+```
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+cp .env.example .env   # ElevenLabs anahtarı ve ses kimliği (hesap açtıysan)
+```
+
+## İş akışı
+
+1. `python scripts/bolumle.py`: senaryoyu bölümlere ayırır, kelime ve karakter sayar.
+2. Seslendirme: `python scripts/tts.py --kuru` ne harcanacağını gösterir; `--bolum 0` ile önce
+   yalnız Bölüm 0'ı üret, sesi beğenince tümünü üret. ElevenLabs hesabı ve aboneliği gerekir.
+3. Görseller: `script/promptlar/sahne_XX.txt` dosyalarını görsel aracında üret,
+   `visuals/ai/sahne_XX.png` olarak kaydet. 3, 11, 19, 30 için isteğe bağlı klip.
+4. `python scripts/charts.py`: 13 grafik ve 3 metin kartını çizer.
+5. `./kurgu.sh 0`: yalnız Bölüm 0'ın deneme kurgusu -> `out/getir_bolum_0.mp4`.
+6. `./kurgu.sh`: tüm video -> `out/getir.mp4`. Müzik için `audio/music/` içine bir dosya koy
+   ya da `MUZIK=audio/music/parca.mp3 ./kurgu.sh`.
+7. `python scripts/subtitles.py`: `out/getir.srt`; özel isimleri elle düzelt.
+8. `python scripts/thumbnail.py`: `visuals/ai/kucuk_resim.png` üzerine yazıyı ekler.
+9. Videoyu baştan sona izle (rakam, telaffuz, logo kaçağı), sonra YouTube'a sen yükle.
+
+Eksik parçalarla da kurgu çalışır: seslendirmesi olmayan bölüm plan süresi kadar sessiz kalır,
+görseli olmayan sahneye "SAHNE XX" yer tutucusu konur. Böylece zamanlama baştan denenebilir.
+
+## Kurgu ayrıntıları
+
+- Bölüm süresi seslendirme süresidir; o bölümün sahnelerine eşit bölüştürülür.
+- Ken Burns: illüstrasyonlarda %12, grafiklerde %5 yakınlaşma; tek/çift sahne yön değiştirir.
+- Müzik döngüde çalar, `--muzik-seviye 0.12` (yaklaşık -18 dB), son 3 sn'de söner.
+- Ses iki geçişli loudnorm ile -14 LUFS / -1 dBTP; betik sonucu ölçüp yazdırır.

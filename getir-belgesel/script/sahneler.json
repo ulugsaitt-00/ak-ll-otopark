@@ -1,0 +1,387 @@
+{
+  "cozunurluk": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "stil_eki": "editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9",
+  "bolumler": [
+    {
+      "no": 0,
+      "plan_baslangic_sn": 0,
+      "plan_sure_sn": 45,
+      "ses": "audio/vo/bolum_0.mp3",
+      "metin": "script/bolumler/bolum_0.txt"
+    },
+    {
+      "no": 1,
+      "plan_baslangic_sn": 45,
+      "plan_sure_sn": 90,
+      "ses": "audio/vo/bolum_1.mp3",
+      "metin": "script/bolumler/bolum_1.txt"
+    },
+    {
+      "no": 2,
+      "plan_baslangic_sn": 135,
+      "plan_sure_sn": 90,
+      "ses": "audio/vo/bolum_2.mp3",
+      "metin": "script/bolumler/bolum_2.txt"
+    },
+    {
+      "no": 3,
+      "plan_baslangic_sn": 225,
+      "plan_sure_sn": 90,
+      "ses": "audio/vo/bolum_3.mp3",
+      "metin": "script/bolumler/bolum_3.txt"
+    },
+    {
+      "no": 4,
+      "plan_baslangic_sn": 315,
+      "plan_sure_sn": 90,
+      "ses": "audio/vo/bolum_4.mp3",
+      "metin": "script/bolumler/bolum_4.txt"
+    },
+    {
+      "no": 5,
+      "plan_baslangic_sn": 405,
+      "plan_sure_sn": 90,
+      "ses": "audio/vo/bolum_5.mp3",
+      "metin": "script/bolumler/bolum_5.txt"
+    },
+    {
+      "no": 6,
+      "plan_baslangic_sn": 495,
+      "plan_sure_sn": 75,
+      "ses": "audio/vo/bolum_6.mp3",
+      "metin": "script/bolumler/bolum_6.txt"
+    },
+    {
+      "no": 7,
+      "plan_baslangic_sn": 570,
+      "plan_sure_sn": 60,
+      "ses": "audio/vo/bolum_7.mp3",
+      "metin": "script/bolumler/bolum_7.txt"
+    },
+    {
+      "no": 8,
+      "plan_baslangic_sn": 630,
+      "plan_sure_sn": 45,
+      "ses": "audio/vo/bolum_8.mp3",
+      "metin": "script/bolumler/bolum_8.txt"
+    }
+  ],
+  "sahneler": [
+    {
+      "no": 1,
+      "bolum": 0,
+      "tur": "grafik",
+      "ekranda": "Değer sayacı 11,8 milyar $'a çıkıyor",
+      "kaynak": "Python grafiği: büyüyen sayı animasyonu",
+      "dosya": "visuals/charts/sahne_01.png",
+      "hareket": "zoom_in"
+    },
+    {
+      "no": 2,
+      "bolum": 0,
+      "tur": "grafik",
+      "ekranda": "Sayı çatlayıp 2,5'e düşüyor",
+      "kaynak": "Python grafiği, kırmızı vurgu",
+      "dosya": "visuals/charts/sahne_02.png",
+      "hareket": "zoom_out"
+    },
+    {
+      "no": 3,
+      "bolum": 0,
+      "tur": "ai",
+      "ekranda": "Kuryeli bir motosiklet gece boş bir caddede uzaklaşıyor",
+      "kaynak": "lone delivery scooter rider seen from behind riding into a foggy empty city street at night, long shadows + stil eki",
+      "dosya": "visuals/ai/sahne_03.png",
+      "hareket": "zoom_in",
+      "prompt": "lone delivery scooter rider seen from behind riding into a foggy empty city street at night, long shadows, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9",
+      "klip": "visuals/clips/sahne_03.mp4",
+      "klip_prompt": "slow camera push-in, subtle motion, no new objects"
+    },
+    {
+      "no": 4,
+      "bolum": 0,
+      "tur": "kart",
+      "ekranda": "Başlık kartı",
+      "kaynak": "ffmpeg ile metin kartı (drawtext)",
+      "dosya": "visuals/charts/sahne_04.png",
+      "hareket": "zoom_out"
+    },
+    {
+      "no": 5,
+      "bolum": 1,
+      "tur": "ai",
+      "ekranda": "Telefonda taksi çağırma arayüzü, harita üzerinde araç ikonları",
+      "kaynak": "smartphone screen showing a generic ride-hailing map with small car icons, Istanbul-like skyline in background + stil eki",
+      "dosya": "visuals/ai/sahne_05.png",
+      "hareket": "zoom_in",
+      "prompt": "smartphone screen showing a generic ride-hailing map with small car icons, Istanbul-like skyline in background, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9"
+    },
+    {
+      "no": 6,
+      "bolum": 1,
+      "tur": "ai",
+      "ekranda": "Ampul anı: taksinin bagajında market poşeti",
+      "kaynak": "taxi trunk opening to reveal a grocery bag with bread and water bottles, playful idea moment + stil eki",
+      "dosya": "visuals/ai/sahne_06.png",
+      "hareket": "zoom_out",
+      "prompt": "taxi trunk opening to reveal a grocery bag with bread and water bottles, playful idea moment, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9"
+    },
+    {
+      "no": 7,
+      "bolum": 1,
+      "tur": "kart",
+      "ekranda": "Üç isim kartı (yüz yok)",
+      "kaynak": "Metin kartı: isim + unvan, siluet ikonları",
+      "dosya": "visuals/charts/sahne_07.png",
+      "hareket": "zoom_in"
+    },
+    {
+      "no": 8,
+      "bolum": 1,
+      "tur": "ai",
+      "ekranda": "Kamyonetten motosiklet ve bisiklete geçiş",
+      "kaynak": "split scene: a small delivery van fading out on the left, a fleet of scooters and bicycles appearing on the right + stil eki",
+      "dosya": "visuals/ai/sahne_08.png",
+      "hareket": "zoom_out",
+      "prompt": "split scene: a small delivery van fading out on the left, a fleet of scooters and bicycles appearing on the right, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9"
+    },
+    {
+      "no": 9,
+      "bolum": 1,
+      "tur": "grafik",
+      "ekranda": "2018 rakamları",
+      "kaynak": "Python: üç büyük sayı kartı (3M+, 60, ~600)",
+      "dosya": "visuals/charts/sahne_09.png",
+      "hareket": "zoom_in"
+    },
+    {
+      "no": 10,
+      "bolum": 2,
+      "tur": "ai",
+      "ekranda": "Mahalle arasında kepenkli küçük depo",
+      "kaynak": "small anonymous warehouse with a half-open shutter in a narrow residential street, warm light inside, shelves visible + stil eki",
+      "dosya": "visuals/ai/sahne_10.png",
+      "hareket": "zoom_out",
+      "prompt": "small anonymous warehouse with a half-open shutter in a narrow residential street, warm light inside, shelves visible, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9"
+    },
+    {
+      "no": 11,
+      "bolum": 2,
+      "tur": "ai",
+      "ekranda": "İçeride hızlı paketleme",
+      "kaynak": "top-down view of hands packing groceries into a bag at speed, motion blur, stopwatch floating above + stil eki",
+      "dosya": "visuals/ai/sahne_11.png",
+      "hareket": "zoom_in",
+      "prompt": "top-down view of hands packing groceries into a bag at speed, motion blur, stopwatch floating above, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9",
+      "klip": "visuals/clips/sahne_11.mp4",
+      "klip_prompt": "slow camera push-in, subtle motion, no new objects"
+    },
+    {
+      "no": 12,
+      "bolum": 2,
+      "tur": "grafik",
+      "ekranda": "Maliyet kalemleri",
+      "kaynak": "Python: sipariş başı maliyet çubuk diyagramı (etiketli, rakamsız temsili)",
+      "dosya": "visuals/charts/sahne_12.png",
+      "hareket": "zoom_out"
+    },
+    {
+      "no": 13,
+      "bolum": 2,
+      "tur": "ai",
+      "ekranda": "Yoğun mahalle haritası, sipariş noktaları",
+      "kaynak": "stylized top-down city map with dense glowing dots around a small hub, radius circle + stil eki",
+      "dosya": "visuals/ai/sahne_13.png",
+      "hareket": "zoom_in",
+      "prompt": "stylized top-down city map with dense glowing dots around a small hub, radius circle, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9"
+    },
+    {
+      "no": 14,
+      "bolum": 3,
+      "tur": "ai",
+      "ekranda": "Boş sokaklar, kapılarda paketler",
+      "kaynak": "quiet residential street during lockdown, closed windows, grocery bags left at several doors + stil eki",
+      "dosya": "visuals/ai/sahne_14.png",
+      "hareket": "zoom_out",
+      "prompt": "quiet residential street during lockdown, closed windows, grocery bags left at several doors, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9"
+    },
+    {
+      "no": 15,
+      "bolum": 3,
+      "tur": "ai",
+      "ekranda": "Para yağmuru",
+      "kaynak": "banknotes raining slowly over a city skyline at dusk, surreal, calm + stil eki",
+      "dosya": "visuals/ai/sahne_15.png",
+      "hareket": "zoom_in",
+      "prompt": "banknotes raining slowly over a city skyline at dusk, surreal, calm, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9"
+    },
+    {
+      "no": 16,
+      "bolum": 3,
+      "tur": "grafik",
+      "ekranda": "Değerleme grafiği 2,6 → 7,5 → 11,8",
+      "kaynak": "Python çizgi grafik (kendi verin)",
+      "dosya": "visuals/charts/sahne_16.png",
+      "hareket": "zoom_out"
+    },
+    {
+      "no": 17,
+      "bolum": 3,
+      "tur": "ai",
+      "ekranda": "Unicorn metaforu",
+      "kaynak": "small origami unicorn standing on a stack of coins, soft spotlight + stil eki",
+      "dosya": "visuals/ai/sahne_17.png",
+      "hareket": "zoom_in",
+      "prompt": "small origami unicorn standing on a stack of coins, soft spotlight, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9"
+    },
+    {
+      "no": 18,
+      "bolum": 4,
+      "tur": "grafik",
+      "ekranda": "Haritada ülkeler yanıyor",
+      "kaynak": "Python veya basit SVG harita: TR, UK, NL, DE, FR, ES, IT, PT, US",
+      "dosya": "visuals/charts/sahne_18.png",
+      "hareket": "zoom_out"
+    },
+    {
+      "no": 19,
+      "bolum": 4,
+      "tur": "ai",
+      "ekranda": "Yağmurlu bir Avrupa şehrinde kurye",
+      "kaynak": "delivery rider in rain on a cobblestone European street, expensive storefronts, cold blue tones + stil eki",
+      "dosya": "visuals/ai/sahne_19.png",
+      "hareket": "zoom_in",
+      "prompt": "delivery rider in rain on a cobblestone European street, expensive storefronts, cold blue tones, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9",
+      "klip": "visuals/clips/sahne_19.mp4",
+      "klip_prompt": "slow camera push-in, subtle motion, no new objects"
+    },
+    {
+      "no": 20,
+      "bolum": 4,
+      "tur": "ai",
+      "ekranda": "İki rakip kurye yan yana yarışıyor",
+      "kaynak": "two delivery scooters racing side by side, riders in plain unbranded jackets, dramatic angle + stil eki",
+      "dosya": "visuals/ai/sahne_20.png",
+      "hareket": "zoom_out",
+      "prompt": "two delivery scooters racing side by side, riders in plain unbranded jackets, dramatic angle, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9"
+    },
+    {
+      "no": 21,
+      "bolum": 4,
+      "tur": "grafik",
+      "ekranda": "Gorillas: 3,1 → ~1,2 milyar $",
+      "kaynak": "Python iki çubuk karşılaştırma",
+      "dosya": "visuals/charts/sahne_21.png",
+      "hareket": "zoom_in"
+    },
+    {
+      "no": 22,
+      "bolum": 5,
+      "tur": "grafik",
+      "ekranda": "Faiz oku yukarı",
+      "kaynak": "Python: temsili faiz eğrisi (gerçek veri istersen merkez bankası verisi indirilir)",
+      "dosya": "visuals/charts/sahne_22.png",
+      "hareket": "zoom_out"
+    },
+    {
+      "no": 23,
+      "bolum": 5,
+      "tur": "grafik",
+      "ekranda": "İngiltere 2022: 80 milyon £ ciro, 168 milyon £ zarar",
+      "kaynak": "Python iki çubuk",
+      "dosya": "visuals/charts/sahne_23.png",
+      "hareket": "zoom_in"
+    },
+    {
+      "no": 24,
+      "bolum": 5,
+      "tur": "ai",
+      "ekranda": "Kapanan depo kepengi",
+      "kaynak": "warehouse shutter coming down at night, single streetlight, empty street + stil eki",
+      "dosya": "visuals/ai/sahne_24.png",
+      "hareket": "zoom_out",
+      "prompt": "warehouse shutter coming down at night, single streetlight, empty street, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9"
+    },
+    {
+      "no": 25,
+      "bolum": 5,
+      "tur": "grafik",
+      "ekranda": "Değerleme 11,8 → 2,5",
+      "kaynak": "Python grafik, düşüş vurgusu",
+      "dosya": "visuals/charts/sahne_25.png",
+      "hareket": "zoom_in"
+    },
+    {
+      "no": 26,
+      "bolum": 6,
+      "tur": "grafik",
+      "ekranda": "Haritada ülkeler sönüyor, yalnız Türkiye kalıyor",
+      "kaynak": "Python/SVG harita animasyonu",
+      "dosya": "visuals/charts/sahne_26.png",
+      "hareket": "zoom_out"
+    },
+    {
+      "no": 27,
+      "bolum": 6,
+      "tur": "ai",
+      "ekranda": "İkiye bölünen kutu",
+      "kaynak": "a cardboard delivery box splitting cleanly into two halves, floating, studio background + stil eki",
+      "dosya": "visuals/ai/sahne_27.png",
+      "hareket": "zoom_in",
+      "prompt": "a cardboard delivery box splitting cleanly into two halves, floating, studio background, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9"
+    },
+    {
+      "no": 28,
+      "bolum": 6,
+      "tur": "ai",
+      "ekranda": "Mahkeme salonu (kimse görünmüyor)",
+      "kaynak": "empty London courtroom interior, wood panels, soft daylight, no people + stil eki",
+      "dosya": "visuals/ai/sahne_28.png",
+      "hareket": "zoom_out",
+      "prompt": "empty London courtroom interior, wood panels, soft daylight, no people, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9"
+    },
+    {
+      "no": 29,
+      "bolum": 7,
+      "tur": "grafik",
+      "ekranda": "Anlaşma şeması: yemek %100, market %15",
+      "kaynak": "Python şema (kendi çizimin)",
+      "dosya": "visuals/charts/sahne_29.png",
+      "hareket": "zoom_in"
+    },
+    {
+      "no": 30,
+      "bolum": 7,
+      "tur": "ai",
+      "ekranda": "Gün batımında İstanbul üzerinde tek kurye",
+      "kaynak": "single delivery rider on a hill overlooking Istanbul-like skyline at sunset, reflective mood + stil eki",
+      "dosya": "visuals/ai/sahne_30.png",
+      "hareket": "zoom_out",
+      "prompt": "single delivery rider on a hill overlooking Istanbul-like skyline at sunset, reflective mood, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9",
+      "klip": "visuals/clips/sahne_30.mp4",
+      "klip_prompt": "slow camera push-in, subtle motion, no new objects"
+    },
+    {
+      "no": 31,
+      "bolum": 8,
+      "tur": "grafik",
+      "ekranda": "Tüm grafik özet zaman çizelgesi",
+      "kaynak": "Python zaman çizelgesi",
+      "dosya": "visuals/charts/sahne_31.png",
+      "hareket": "zoom_in"
+    },
+    {
+      "no": 32,
+      "bolum": 8,
+      "tur": "kart",
+      "ekranda": "Abone ol kartı",
+      "kaynak": "Metin kartı",
+      "dosya": "visuals/charts/sahne_32.png",
+      "hareket": "zoom_out"
+    }
+  ]
+}
