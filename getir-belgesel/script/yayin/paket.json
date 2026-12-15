@@ -1,0 +1,60 @@
+{
+  "proje": "Getir belgeseli",
+  "video_dosyasi": "getir_taslak_720p.mp4",
+  "basliklar": [
+    "Getir'e Ne Oldu? 11,8 Milyar Dolardan Uber'e",
+    "Getir'in Yükselişi ve Düşüşü: 10 Dakikalık İmparatorluk",
+    "Dünyayı Fethetmeye Giden Türk Girişimi Neden Geri Döndü?"
+  ],
+  "aciklama_giris": "Mart 2022'de değeri 11,8 milyar dolardı. 2026'da yemek işi Uber'e 335 milyon dolara satıldı. Getir'in İstanbul'daki küçük depolardan Avrupa'ya ve tekrar Türkiye'ye uzanan hikayesi.",
+  "bolum_adlari": [
+    "Giriş",
+    "Taksiden markete",
+    "On dakika makinesi",
+    "Pandemi ve para yağmuru",
+    "Dünyaya açılış",
+    "Müzik durunca",
+    "Geri çekilme",
+    "Son perde: Uber",
+    "Kapanış"
+  ],
+  "kaynaklar_kisa": "Uber SEC 8-K (Şubat 2026) ve Q3 2026 sunumu, Bloomberg, Financial Times, CNBC, Daily Sabah, Anadolu Ajansı, City AM, Webrazzi, Webtekno, Contrary Research, The Next Web, TBMag, Grocery Gazette.",
+  "ses_notu": "Seslendirmede yapay zeka (metin okuma) aracı kullanılmıştır.",
+  "bagimsizlik_notu": "Bu video bağımsız bir anlatımdır; Getir, Uber veya Mubadala ile bir bağlantısı yoktur. Dava kısmındaki ifadeler tarafların iddialarıdır; mahkeme kararı değildir.",
+  "hashtagler": [
+    "#Getir",
+    "#Girişim",
+    "#İşDünyası"
+  ],
+  "etiketler": [
+    "getir",
+    "getir hikayesi",
+    "getir ne oldu",
+    "getir uber",
+    "uber getir satın aldı",
+    "türk girişimi",
+    "türk şirketleri",
+    "startup belgesel",
+    "iş belgeseli",
+    "nazım salur",
+    "mubadala",
+    "hızlı teslimat",
+    "gorillas",
+    "trendyol go",
+    "decacorn",
+    "unicorn şirket",
+    "girişimcilik",
+    "ekonomi belgesel"
+  ],
+  "ayarlar": [
+    "Kitle: Çocuklar için yapılmamıştır.",
+    "Değiştirilmiş veya yapay içerik: Hayır. Görseller gerçekçi değil, illüstrasyon ve grafiktir; gerçek bir kişiyi bir şey yaparken göstermez. Gerçekçi bir klip eklenirse Evet işaretle.",
+    "Kategori: Eğitim (alternatif: Bilim ve Teknoloji).",
+    "Dil: Türkçe. Altyazı: `python scripts/subtitles.py` ile üretilen `out/getir.srt` (isimleri kontrol et).",
+    "Bitiş ekranı: son 20 saniyeye abone ol ve bir sonraki video kartı.",
+    "Taslak uyarısı: bu sürümün sesi espeak-ng ile üretilmiş taslak sestir ve müzik yoktur. Yayından önce sesi edge-tts veya ElevenLabs ile yenile (README)."
+  ],
+  "kucuk_resim_ust": "11,8 MİLYAR $",
+  "kucuk_resim_alt": "→ UBER",
+  "kucuk_resim_ustu_cizili": true
+}

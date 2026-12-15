@@ -59,7 +59,7 @@ def grenle(ax, yogunluk=0.035):
 def kaydet(fig, ax, no):
     grenle(ax)
     HEDEF.mkdir(parents=True, exist_ok=True)
-    yol = HEDEF / f"sahne_{no:02d}.png"
+    yol = HEDEF / (f"sahne_{no:02d}.png" if isinstance(no, int) else f"{no}.png")
     fig.savefig(yol, dpi=100)
     plt.close(fig)
     print(f"  {yol.relative_to(KOK)}")
@@ -524,12 +524,32 @@ def s30():
     return fig, ax
 
 
+def kucuk_resim():
+    """Küçük resim arka planı: solda yükselen grafik ve kurye, sağda karanlığa düşen çizgi."""
+    fig, ax = tuval("#1B2A41", "#0B1320")
+    poly(ax, [(0, 0), (960, 0), (960, 1080), (0, 1080)], AMBER, 0.6, alpha=0.18)
+    for r, a in ((520, 0.10), (320, 0.12)):
+        ax.add_patch(Circle((700, 560), r, fc=AMBER2, alpha=a, zorder=0.7))
+    x = [80, 300, 480, 640, 820, 960, 1120, 1300, 1500, 1760]
+    y = [180, 260, 330, 470, 640, 760, 600, 420, 230, 60]
+    ax.plot(x[:6], y[:6], color=AMBER, lw=22, solid_capstyle="round", zorder=4)
+    ax.plot(x[5:], y[5:], color=TURUNCU, lw=22, solid_capstyle="round", zorder=4)
+    for xi, yi in zip(x[:6], y[:6]):
+        ax.add_patch(Circle((xi, yi), 22, fc=AMBER2, zorder=5))
+    ax.add_patch(Circle((960, 760), 36, fc=KREM, zorder=6))
+    poly(ax, [(960, 0), (1920, 0), (1920, 1080), (960, 1080)], GECE, 0.8, alpha=0.55)
+    motor(ax, 380, 90, s=0.9, z=7)
+    kutu(ax, 0, 0, 1920, 70, "#0B1320", 3)
+    return fig, ax
+
+
 CIZIMLER = {3: s03, 5: s05, 6: s06, 8: s08, 10: s10, 11: s11, 13: s13, 14: s14, 15: s15,
-            17: s17, 19: s19, 20: s20, 24: s24, 27: s27, 28: s28, 30: s30}
+            17: s17, 19: s19, 20: s20, 24: s24, 27: s27, 28: s28, 30: s30,
+            "kucuk_resim": kucuk_resim}
 
 
 def main():
-    secili = [int(a) for a in sys.argv[1:]] or sorted(CIZIMLER)
+    secili = [int(a) if a.isdigit() else a for a in sys.argv[1:]] or list(CIZIMLER)
     print("İllüstrasyonlar çiziliyor:")
     for no in secili:
         fig, ax = CIZIMLER[no]()
