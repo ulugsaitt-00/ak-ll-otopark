@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+build/
+out/
+audio/vo/*.mp3
+audio/music/*
+visuals/ai/*.png
+visuals/clips/*.mp4
+!**/.gitkeep

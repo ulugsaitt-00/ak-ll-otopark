@@ -1,0 +1,321 @@
+{
+  "cozunurluk": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "stil_eki": "editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9",
+  "bolumler": [
+    {
+      "no": 0,
+      "plan_baslangic_sn": 0,
+      "plan_sure_sn": 40,
+      "ses": "audio/vo/bolum_0.mp3",
+      "metin": "script/bolumler/bolum_0.txt"
+    },
+    {
+      "no": 1,
+      "plan_baslangic_sn": 40,
+      "plan_sure_sn": 70,
+      "ses": "audio/vo/bolum_1.mp3",
+      "metin": "script/bolumler/bolum_1.txt"
+    },
+    {
+      "no": 2,
+      "plan_baslangic_sn": 110,
+      "plan_sure_sn": 70,
+      "ses": "audio/vo/bolum_2.mp3",
+      "metin": "script/bolumler/bolum_2.txt"
+    },
+    {
+      "no": 3,
+      "plan_baslangic_sn": 180,
+      "plan_sure_sn": 70,
+      "ses": "audio/vo/bolum_3.mp3",
+      "metin": "script/bolumler/bolum_3.txt"
+    },
+    {
+      "no": 4,
+      "plan_baslangic_sn": 250,
+      "plan_sure_sn": 70,
+      "ses": "audio/vo/bolum_4.mp3",
+      "metin": "script/bolumler/bolum_4.txt"
+    },
+    {
+      "no": 5,
+      "plan_baslangic_sn": 320,
+      "plan_sure_sn": 70,
+      "ses": "audio/vo/bolum_5.mp3",
+      "metin": "script/bolumler/bolum_5.txt"
+    },
+    {
+      "no": 6,
+      "plan_baslangic_sn": 390,
+      "plan_sure_sn": 70,
+      "ses": "audio/vo/bolum_6.mp3",
+      "metin": "script/bolumler/bolum_6.txt"
+    },
+    {
+      "no": 7,
+      "plan_baslangic_sn": 460,
+      "plan_sure_sn": 60,
+      "ses": "audio/vo/bolum_7.mp3",
+      "metin": "script/bolumler/bolum_7.txt"
+    },
+    {
+      "no": 8,
+      "plan_baslangic_sn": 520,
+      "plan_sure_sn": 40,
+      "ses": "audio/vo/bolum_8.mp3",
+      "metin": "script/bolumler/bolum_8.txt"
+    }
+  ],
+  "sahneler": [
+    {
+      "no": 1,
+      "bolum": 0,
+      "tur": "grafik",
+      "ekranda": "16,5 milyar $ değerleme, Ağustos 2021",
+      "kaynak": "scripts/charts.py",
+      "dosya": "visuals/charts/sahne_01.png",
+      "hareket": "zoom_in"
+    },
+    {
+      "no": 2,
+      "bolum": 0,
+      "tur": "ai",
+      "ekranda": "Mutfak masasında dizüstü bilgisayar ve kargo kutuları",
+      "kaynak": "yapay zeka promptu + stil eki",
+      "dosya": "visuals/ai/sahne_02.png",
+      "hareket": "zoom_out",
+      "prompt": "a laptop on a small kitchen table surrounded by a few fashion parcels and a clothes hanger, night, warm lamp light, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9"
+    },
+    {
+      "no": 3,
+      "bolum": 0,
+      "tur": "kart",
+      "ekranda": "Başlık kartı: TRENDYOL",
+      "kaynak": "scripts/charts.py",
+      "dosya": "visuals/charts/sahne_03.png",
+      "hareket": "zoom_in"
+    },
+    {
+      "no": 4,
+      "bolum": 1,
+      "tur": "ai",
+      "ekranda": "Askıda kıyafetler ve geri sayan saat (sınırlı süreli indirim)",
+      "kaynak": "yapay zeka promptu + stil eki",
+      "dosya": "visuals/ai/sahne_04.png",
+      "hareket": "zoom_out",
+      "prompt": "a clothing rack with a few garments and a large countdown clock with a sale tag, playful, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9"
+    },
+    {
+      "no": 5,
+      "bolum": 1,
+      "tur": "kart",
+      "ekranda": "Kurucu isim kartları (yüz yok)",
+      "kaynak": "scripts/charts.py",
+      "dosya": "visuals/charts/sahne_05.png",
+      "hareket": "zoom_in"
+    },
+    {
+      "no": 6,
+      "bolum": 1,
+      "tur": "kart",
+      "ekranda": "İlk yatırımcılar kartı",
+      "kaynak": "scripts/charts.py",
+      "dosya": "visuals/charts/sahne_06.png",
+      "hareket": "zoom_out"
+    },
+    {
+      "no": 7,
+      "bolum": 2,
+      "tur": "ai",
+      "ekranda": "Küçük dükkanlardan tek bir telefona akan ürünler (pazaryeri)",
+      "kaynak": "yapay zeka promptu + stil eki",
+      "dosya": "visuals/ai/sahne_07.png",
+      "hareket": "zoom_in",
+      "prompt": "many tiny shop stalls in a row sending small parcels along glowing paths into one large smartphone, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9"
+    },
+    {
+      "no": 8,
+      "bolum": 2,
+      "tur": "ai",
+      "ekranda": "Kargo kamyonları ve paket ağı (Trendyol Express)",
+      "kaynak": "yapay zeka promptu + stil eki",
+      "dosya": "visuals/ai/sahne_08.png",
+      "hareket": "zoom_out",
+      "prompt": "delivery vans driving on a road network connecting a warehouse to small houses, parcels, night, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9"
+    },
+    {
+      "no": 9,
+      "bolum": 2,
+      "tur": "ai",
+      "ekranda": "İkinci el askı ve el değiştiren kıyafet (Dolap)",
+      "kaynak": "yapay zeka promptu + stil eki",
+      "dosya": "visuals/ai/sahne_09.png",
+      "hareket": "zoom_in",
+      "prompt": "two hands passing a folded sweater on a hanger between two smartphones, soft light, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9"
+    },
+    {
+      "no": 10,
+      "bolum": 3,
+      "tur": "grafik",
+      "ekranda": "728 milyon $, Haziran 2018",
+      "kaynak": "scripts/charts.py",
+      "dosya": "visuals/charts/sahne_10.png",
+      "hareket": "zoom_out"
+    },
+    {
+      "no": 11,
+      "bolum": 3,
+      "tur": "ai",
+      "ekranda": "Doğu ile batıyı bağlayan köprü ve paketler",
+      "kaynak": "yapay zeka promptu + stil eki",
+      "dosya": "visuals/ai/sahne_11.png",
+      "hareket": "zoom_in",
+      "prompt": "a long bridge connecting two stylized cities, parcels travelling across, dawn, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9"
+    },
+    {
+      "no": 12,
+      "bolum": 3,
+      "tur": "grafik",
+      "ekranda": "Alibaba yatırımları: 2018, 2021, 2023",
+      "kaynak": "scripts/charts.py",
+      "dosya": "visuals/charts/sahne_12.png",
+      "hareket": "zoom_out"
+    },
+    {
+      "no": 13,
+      "bolum": 4,
+      "tur": "grafik",
+      "ekranda": "Değerleme: ~0,75 → 16,5 milyar $",
+      "kaynak": "scripts/charts.py",
+      "dosya": "visuals/charts/sahne_13.png",
+      "hareket": "zoom_in"
+    },
+    {
+      "no": 14,
+      "bolum": 4,
+      "tur": "kart",
+      "ekranda": "2021 yatırım turu katılımcıları",
+      "kaynak": "scripts/charts.py",
+      "dosya": "visuals/charts/sahne_14.png",
+      "hareket": "zoom_out"
+    },
+    {
+      "no": 15,
+      "bolum": 4,
+      "tur": "ai",
+      "ekranda": "Şehir silüetinin üstünde yükselen sütun",
+      "kaynak": "yapay zeka promptu + stil eki",
+      "dosya": "visuals/ai/sahne_15.png",
+      "hareket": "zoom_in",
+      "prompt": "a tall glowing bar chart column rising above a city skyline at dusk, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9"
+    },
+    {
+      "no": 16,
+      "bolum": 5,
+      "tur": "ai",
+      "ekranda": "Terazi ve algoritma kodu",
+      "kaynak": "yapay zeka promptu + stil eki",
+      "dosya": "visuals/ai/sahne_16.png",
+      "hareket": "zoom_out",
+      "prompt": "a balance scale with a shopping bag on one side and lines of abstract code on the other, courtroom wood tones, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9"
+    },
+    {
+      "no": 17,
+      "bolum": 5,
+      "tur": "grafik",
+      "ekranda": "61.342.847 TL ceza, Temmuz 2023",
+      "kaynak": "scripts/charts.py",
+      "dosya": "visuals/charts/sahne_17.png",
+      "hareket": "zoom_in"
+    },
+    {
+      "no": 18,
+      "bolum": 5,
+      "tur": "ai",
+      "ekranda": "Arama sonuçlarında öne çıkarılan tek ürün",
+      "kaynak": "yapay zeka promptu + stil eki",
+      "dosya": "visuals/ai/sahne_18.png",
+      "hareket": "zoom_out",
+      "prompt": "a stylized phone search results list where one product card glows and pushes others down, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9"
+    },
+    {
+      "no": 19,
+      "bolum": 6,
+      "tur": "grafik",
+      "ekranda": "Harita: İstanbul → Berlin (2022), Riyad ve Dubai (2023)",
+      "kaynak": "scripts/charts.py",
+      "dosya": "visuals/charts/sahne_19.png",
+      "hareket": "zoom_in"
+    },
+    {
+      "no": 20,
+      "bolum": 6,
+      "tur": "ai",
+      "ekranda": "Körfez şehri silüeti ve paketler",
+      "kaynak": "yapay zeka promptu + stil eki",
+      "dosya": "visuals/ai/sahne_20.png",
+      "hareket": "zoom_out",
+      "prompt": "a modern Gulf city skyline at sunset with desert dunes and parcels arriving, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9"
+    },
+    {
+      "no": 21,
+      "bolum": 6,
+      "tur": "grafik",
+      "ekranda": "Körfez: 1 milyar $ ilk yıl, 2 milyar $ yatırım planı",
+      "kaynak": "scripts/charts.py",
+      "dosya": "visuals/charts/sahne_21.png",
+      "hareket": "zoom_in"
+    },
+    {
+      "no": 22,
+      "bolum": 7,
+      "tur": "grafik",
+      "ekranda": "Uber–Trendyol Go: %85, ~700 milyon $; 2024 rakamları",
+      "kaynak": "scripts/charts.py",
+      "dosya": "visuals/charts/sahne_22.png",
+      "hareket": "zoom_out"
+    },
+    {
+      "no": 23,
+      "bolum": 7,
+      "tur": "ai",
+      "ekranda": "Gece şehirde yemek taşıyan kurye",
+      "kaynak": "yapay zeka promptu + stil eki",
+      "dosya": "visuals/ai/sahne_23.png",
+      "hareket": "zoom_in",
+      "prompt": "a food delivery scooter rider at night in a city street, warm shop lights, no logos, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9"
+    },
+    {
+      "no": 24,
+      "bolum": 8,
+      "tur": "grafik",
+      "ekranda": "Zaman çizelgesi 2010-2026",
+      "kaynak": "scripts/charts.py",
+      "dosya": "visuals/charts/sahne_24.png",
+      "hareket": "zoom_out"
+    },
+    {
+      "no": 25,
+      "bolum": 8,
+      "tur": "ai",
+      "ekranda": "Telefondan dünyaya uçan paketler",
+      "kaynak": "yapay zeka promptu + stil eki",
+      "dosya": "visuals/ai/sahne_25.png",
+      "hareket": "zoom_in",
+      "prompt": "a smartphone on a table with small parcels flying out towards a world map, sunrise tones, editorial 2.5D illustration, muted navy and warm amber palette, soft film grain, cinematic lighting, clean shapes, no text, no logos, no brand names, 16:9"
+    },
+    {
+      "no": 26,
+      "bolum": 8,
+      "tur": "kart",
+      "ekranda": "Abone ol kartı",
+      "kaynak": "scripts/charts.py",
+      "dosya": "visuals/charts/sahne_26.png",
+      "hareket": "zoom_out"
+    }
+  ]
+}

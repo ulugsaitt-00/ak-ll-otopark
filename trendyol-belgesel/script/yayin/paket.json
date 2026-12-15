@@ -1,0 +1,42 @@
+{
+  "proje": "Trendyol belgeseli",
+  "video_dosyasi": "trendyol_taslak_720p.mp4",
+  "basliklar": [
+    "Trendyol Nasıl Türkiye'nin İlk Decacorn'u Oldu?",
+    "Bir Moda Sitesinden 16,5 Milyar Dolara: Trendyol'un Hikayesi",
+    "Alibaba, Rekabet Cezası ve Uber: Trendyol'un Büyüme Hikayesi"
+  ],
+  "aciklama_giris": "2010'da sınırlı süreli indirimlerle başlayan bir moda sitesi, 2021'de 16,5 milyar dolar değerlemeyle Türkiye'nin ilk decacorn'u oldu. Pazaryerine dönüşüm, Alibaba ortaklığı, Rekabet Kurulu cezası, Körfez ve Avrupa açılımı ve Trendyol Go'nun Uber'e satışı.",
+  "bolum_adlari": [
+    "Giriş",
+    "Sınırlı süreli indirim",
+    "Pazaryerine dönüşüm",
+    "Doğudan gelen ortak",
+    "Türkiye'nin ilk decacorn'u",
+    "Kuralın hakemi",
+    "Sınırların ötesi",
+    "Uber ve Trendyol Go",
+    "Kapanış"
+  ],
+  "kaynaklar_kisa": "Rekabet Kurumu kararı, Uber 10-Q raporları, General Atlantic, TechCrunch, Bloomberg, Daily Sabah, Webrazzi, Global Venturing, Invest in Türkiye, Tech.eu, The National, Zawya, AGBI, SCMP, TechNode, BloombergHT, Cumhuriyet.",
+  "ses_notu": "Seslendirmede yapay zeka (metin okuma) aracı kullanılmıştır.",
+  "bagimsizlik_notu": "Bu video bağımsız bir anlatımdır; Trendyol, Alibaba veya Uber ile bir bağlantısı yoktur. Rekabet Kurulu kısmı kurulun kararını aktarır; şirketin itirazının sonucu bu videoda yer almaz.",
+  "hashtagler": ["#Trendyol", "#Girişim", "#İşDünyası"],
+  "etiketler": [
+    "trendyol", "trendyol hikayesi", "trendyol belgesel", "trendyol nasıl büyüdü", "trendyol alibaba",
+    "trendyol go uber", "decacorn", "türkiye'nin ilk decacorn'u", "demet mutlu", "e-ticaret",
+    "pazaryeri", "türk girişimi", "startup belgesel", "iş belgeseli", "rekabet kurulu trendyol",
+    "dolap", "girişimcilik", "ekonomi belgesel"
+  ],
+  "ayarlar": [
+    "Kitle: Çocuklar için yapılmamıştır.",
+    "Değiştirilmiş veya yapay içerik: Hayır. Görseller gerçekçi değil, illüstrasyon ve grafiktir; gerçek bir kişiyi bir şey yaparken göstermez. Gerçekçi bir klip eklenirse Evet işaretle.",
+    "Kategori: Eğitim (alternatif: Bilim ve Teknoloji).",
+    "Dil: Türkçe. Altyazı: `python scripts/subtitles.py` ile üretilen `out/trendyol.srt` (isimleri kontrol et).",
+    "Bitiş ekranı: son 20 saniyeye abone ol ve bir sonraki video kartı (Getir belgeseli).",
+    "Taslak uyarısı: bu sürümün sesi espeak-ng ile üretilmiş taslak sestir ve müzik yoktur. Yayından önce sesi edge-tts veya ElevenLabs ile yenile (README)."
+  ],
+  "kucuk_resim_ust": "16,5 MİLYAR $",
+  "kucuk_resim_alt": "İLK DECACORN",
+  "kucuk_resim_ustu_cizili": false
+}
