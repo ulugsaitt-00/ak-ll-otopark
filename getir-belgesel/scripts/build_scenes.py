@@ -3,7 +3,7 @@
 Süre: her bölümün süresi (seslendirme varsa mp3 süresi, yoksa plandaki süre) o
 bölümdeki sahnelere eşit bölüştürülür. Kaynak önceliği:
   1. visuals/clips/sahne_XX.mp4 (görselden videoya klip, varsa) -> döngü/kırpma
-  2. sahneler.json'daki PNG -> Ken Burns (yavaş yakınlaşma/uzaklaşma)
+  2. sahneler.json'daki PNG, yoksa visuals/ciz/sahne_XX.png -> Ken Burns
   3. Hiçbiri yoksa yer tutucu kart (build/yer_tutucu/) -> deneme kurgusu için
 
     python scripts/build_scenes.py            # tüm video
@@ -69,6 +69,9 @@ def main():
                 klip_uydur(klip, cikti, pay)
                 kaynak = s["klip"]
             else:
+                cizim = KOK / "visuals" / "ciz" / f"sahne_{s['no']:02d}.png"
+                if not gorsel.exists() and s["tur"] == "ai" and cizim.exists():
+                    gorsel = cizim  # yapay zeka görseli yoksa kendi çizimimiz
                 if not gorsel.exists():
                     from charts import yer_tutucu  # matplotlib yalnız gerektiğinde
                     gorsel = BUILD / "yer_tutucu" / f"sahne_{s['no']:02d}.png"

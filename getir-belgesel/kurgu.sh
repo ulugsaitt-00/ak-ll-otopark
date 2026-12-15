@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Kurgu hattı: bölümle -> grafikler -> sahne klipleri -> birleştir.
-# Seslendirme (scripts/tts.py) ücretli bir hesap gerektirdiği için burada çalıştırılmaz.
+# Seslendirme ayrı adımdır: python scripts/tts.py (bkz. README).
 #
 #   ./kurgu.sh            # tüm video  -> out/getir.mp4
 #   ./kurgu.sh 0          # yalnız Bölüm 0 deneme -> out/getir_bolum_0.mp4
@@ -17,5 +17,6 @@ MUZIK_ARG=()
 
 "$PY" scripts/bolumle.py
 "$PY" scripts/charts.py
+"$PY" scripts/illustrasyonlar.py
 "$PY" scripts/build_scenes.py "${BOLUM_ARG[@]}"
 "$PY" scripts/assemble.py "${BOLUM_ARG[@]}" "${MUZIK_ARG[@]}"

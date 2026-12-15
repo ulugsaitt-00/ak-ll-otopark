@@ -37,11 +37,13 @@ cp .env.example .env   # ElevenLabs anahtarı ve ses kimliği (hesap açtıysan)
 ## İş akışı
 
 1. `python scripts/bolumle.py`: senaryoyu bölümlere ayırır, kelime ve karakter sayar.
-2. Seslendirme: `python scripts/tts.py --kuru` ne harcanacağını gösterir; `--bolum 0` ile önce
-   yalnız Bölüm 0'ı üret, sesi beğenince tümünü üret. ElevenLabs hesabı ve aboneliği gerekir.
+2. Seslendirme: `python scripts/tts.py --bolum 0` ile önce yalnız Bölüm 0'ı üret, beğenince tümünü.
+   Motor seçimi aşağıda (Seslendirme bölümü).
 3. Görseller: `script/promptlar/sahne_XX.txt` dosyalarını görsel aracında üret,
    `visuals/ai/sahne_XX.png` olarak kaydet. 3, 11, 19, 30 için isteğe bağlı klip.
 4. `python scripts/charts.py`: 13 grafik ve 3 metin kartını çizer.
+   `python scripts/illustrasyonlar.py`: yapay zeka görseli olmayan 16 sahne için kendi çizimlerimiz
+   (`visuals/ciz/`). `visuals/ai/` içinde görsel varsa kurgu onu tercih eder.
 5. `./kurgu.sh 0`: yalnız Bölüm 0'ın deneme kurgusu -> `out/getir_bolum_0.mp4`.
 6. `./kurgu.sh`: tüm video -> `out/getir.mp4`. Müzik için `audio/music/` içine bir dosya koy
    ya da `MUZIK=audio/music/parca.mp3 ./kurgu.sh`.
@@ -51,6 +53,24 @@ cp .env.example .env   # ElevenLabs anahtarı ve ses kimliği (hesap açtıysan)
 
 Eksik parçalarla da kurgu çalışır: seslendirmesi olmayan bölüm plan süresi kadar sessiz kalır,
 görseli olmayan sahneye "SAHNE XX" yer tutucusu konur. Böylece zamanlama baştan denenebilir.
+
+## Seslendirme
+
+`scripts/tts.py --motor ...`:
+
+| Motor | Hesap | Kalite | Not |
+|---|---|---|---|
+| `edge` (varsayılan) | Gerekmez | İyi, doğal nöral ses (`tr-TR-AhmetNeural`, `tr-TR-EmelNeural`) | `pip install edge-tts`. Microsoft Edge'in sesli okuma hizmetini kullanır; **resmi bir API değildir ve ticari kullanım şartları net değildir.** Para kazanan bir kanalda risklidir. Websocket kullandığı için bazı bulut ortamlarında çalışmaz; kendi bilgisayarında çalışır |
+| `espeak` | Gerekmez | Robotik | Tamamen yerel ve ücretsiz. Yalnız taslak ve zamanlama için |
+| `elevenlabs` | Ücretli hesap | En doğal | `.env` içinde `ELEVENLABS_API_KEY` ve `VOICE_ID`. Ticari kullanım Starter ve üstü planlara dahil |
+
+Kanal para kazanmaya başlayacaksa ileride ElevenLabs'e (ya da lisansı açık başka bir TTS'e) geçmek
+en güvenli yol: `python scripts/tts.py --motor elevenlabs --zorla`, sonra `./kurgu.sh`.
+Motor değiştirince eski mp3'leri `--zorla` ile yenile; süreler değişeceği için kurgu yeniden çalışmalı.
+
+## Kaynaklar ve lisanslar
+
+Videodaki her görsel ve sesin kaynağı: [KAYNAKLAR_VE_LISANSLAR.md](KAYNAKLAR_VE_LISANSLAR.md).
 
 ## Kurgu ayrıntıları
 

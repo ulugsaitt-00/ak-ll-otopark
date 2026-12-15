@@ -9,6 +9,8 @@ Kaynak paket: Claude Doc "Getir belgeseli: senaryo ve üretim paketi" (12 Aralı
 - `script/sahneler.json`: 32 sahne (no, bölüm, tür, dosya, hareket, prompt). Kurgu sırası budur.
 - `script/promptlar/sahne_XX.txt`: yapay zeka görsel promptları (stil eki dahil).
 - `script/arastirma.md`: kaynaklı zaman çizelgesi. Senaryodaki her rakam buradan gelmeli.
+- `visuals/ciz/`: `scripts/illustrasyonlar.py` ile çizilen özgün illüstrasyonlar (yapay zeka görseli yoksa kullanılır).
+- `KAYNAKLAR_VE_LISANSLAR.md`: videodaki her görsel ve sesin kaynağı ve lisansı. Yeni dış görsel eklenince güncellenir.
 
 ## Kurallar
 - Rakam değiştirmeden önce `script/arastirma.md` ile karşılaştır; doğrulanamayan bilgi senaryoya girmez.
